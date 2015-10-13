@@ -16,6 +16,7 @@ If you're interested in learning how to use the framework, please visit our [Git
 * basic DLL support
   * basic framework-level function call for DLLs in the ScriptDlls folder
   * documentation on existing DLL calls and notes on how to make DLLs
+* extensible search functions
 
 **0.9.0** - no estimate for delivery yet
 * improved support for items (adding of screen regions and media items to the stage)
