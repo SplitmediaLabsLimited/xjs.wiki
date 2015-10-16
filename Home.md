@@ -20,4 +20,6 @@ If you're interested in learning how to use the framework, please visit our [Git
 * modified search by name function to allow safest way of name comparison
 
 **0.9.0** - no estimate for delivery yet
-* improved support for items (adding of screen regions and media items to the stage)
+* improved support for items:
+  * adding of screen regions, images, and other media items to the stage
+  * additional functionality for media items (playback/syncing methods) 
