@@ -24,10 +24,11 @@ Notable framework changes:
   * Common errors
   * Updated article on extension plugins
   * Developing plugins with ES6
-* Other changes:
-  * fix: HTMLItem methods setBrowserJS, enableBrowserJS, setCustomCSS, enableCustomCSS not returning promise of HTMLItem object (erroneously returning window object for this context)
-  * fix: ItemLayout interface method getPosition interchanging left and top values
-  * fix: Scene searchAllForItemId method sometimes failing due to error in checking for valid source ID
+
+Other changes:
+  * fix: `HTMLItem` methods `setBrowserJS`, `enableBrowserJS`, `setCustomCSS`, `enableCustomCSS` not returning promise of `HTMLItem` object (erroneously returning window object for this context)
+  * fix: `ItemLayout` interface method `getPosition` interchanging left and top values
+  * fix: Scene `searchAllForItemId` method sometimes failing due to error in checking for valid source ID
   * fix: browser configuration sometimes reverting to previous settings when reloading/refreshing source
   * change: disable incompatible autoDialog for source config window (throw an error)
 
