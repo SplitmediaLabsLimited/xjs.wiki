@@ -1,25 +1,36 @@
 # XSplit JS Framework
 
-Welcome to the Wiki. This is where we outline our software roadmap for those interested in upcoming features.
+Welcome to the Wiki. This is where we post our release notes for new releases, and outline our software roadmap for upcoming features.
 
 If you're interested in learning how to use the framework, please visit our [Github Page](xjsframework.github.io) instead.
 
-## Roadmap
+## Release Notes
 
-**0.8.0** - estimated delivery: October 21, 2015
-* improved support for authentication to external services using dialogs
-  * bugfixes to the Dialog module
-  * browser cookie clearing
-* getting font list
-* basic support for screen regions / flash items / media items (specifically, this is at the type-detection level through the `getItems()` call: this will allow you to properly set properties of the above items if they already exist)
-* saving/loading Extension Plugin configurations
-* basic DLL support
-  * basic framework-level function call for DLLs in the ScriptDlls folder
-  * documentation on existing DLL calls and notes on how to make DLLs
-* extensible search functions
-* modified search by name function to allow safest way of name comparison
+### 0.8.0 ([issues](https://github.com/xjsframework/xjs/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A0.8.0+))
+This milestone marks our move from our internal issue tracking to Git issues, so not all issues may be found in the link above.
+
+Notable framework changes:
+* New features:
+  * getting system fonts (`System.getFonts`)
+  * clearing browser cookies (`App.clearBrowserCookies`)
+  * new Item subclasses (`ScreenItem`, `FlashItem`, `MediaItem`, `ImageItem`). These should now all be detected appropriately by `Scene#getItems()`. 
+  * `URL` class to allow adding new URL sources to current scene
+  * new `Extension` class, the extension plugin's complement of the source plugin's `Item `class (currently used for saving/loading Extension configuration). In the future this might be used to represent all other extensions present.
+  * Two new extensible utility functions for searching: one that returns items matching some test (`Scene.filterItems()`), and another that returns scenes containing items that match some test (`Scene.filterScenesByItems()`).
+* Breaking changes:
+  * We've updated our Item search function. First we did a little naming change for clarity (and consistency with our filtering functions described above). `Scene.searchAllForItemName()` is now `Scene.searchItemsByName`. `Scene.searchAllForItemId()` is now `Scene.searchItemsById()`. An important note regarding `searchItemsByName` is that it now searches by Custom Name first, and uses the Name property as a fallback. This is in line with our recommended practice to prefer Custom Name over Name (as users will want to have consistent information.)
+* New/updated tutorial articles at our [website](http://xjsframework.github.io/tutorials.html):
+  * Using Dialogs for authentication
+  * Common errors
+  * Updated article on extension plugins
+  * Developing plugins with ES6
+
+## Roadmap
 
 **0.9.0** - no estimate for delivery yet
 * improved support for items:
   * adding of screen regions, images, and other media items to the stage
   * additional functionality for media items (playback/syncing methods) 
+* basic DLL support
+  * basic framework-level function call for DLLs in the ScriptDlls folder
+  * documentation on existing DLL calls and notes on how to make DLLs
