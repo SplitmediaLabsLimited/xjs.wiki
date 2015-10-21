@@ -32,6 +32,17 @@ Other changes:
   * fix: browser configuration sometimes reverting to previous settings when reloading/refreshing source
   * change: disable incompatible autoDialog for source config window (throw an error)
 
+### 0.7.0
+* `HTMLItem` methods for browser JS and CSS
+* Prepare event system for different types of windows. `ExtensionWindow` now receives `scene-load` events. Other windows (source plugin, source configuration) now ready to receive new events as they are implemented in the application
+* `ExtensionWindow` resizing function
+* `Channel` class for getting stream statistics
+* initial implementation of `Dialog`
+* better API documentation (missing docs, document inheritance chain, explicit mention of chainable methods)
+* fix: `HTMLItem#getUrl` should only return the URL
+* fix: reverse order of parameters for `Scene#setItemOrder` for "top-down" flow
+* fix: typo with set background color window call
+
 ## Roadmap
 
 **0.9.0** - no estimate for delivery yet
