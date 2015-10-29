@@ -45,10 +45,12 @@ Other changes:
 
 ## Roadmap
 
-**0.9.0** - no estimate for delivery yet
-* improved support for items:
-  * adding of screen regions, images, and other media items to the stage
-  * additional functionality for media items (playback/syncing methods) 
+**0.9.0** - October 30, 2015
 * basic DLL support
   * basic framework-level function call for DLLs in the ScriptDlls folder
   * documentation on existing DLL calls and notes on how to make DLLs
+
+**0.10.0** - no estimate for delivery yet
+* improved support for items:
+  * adding of screen regions, images, and other media items to the stage
+  * additional functionality for media items (playback/syncing methods) 
