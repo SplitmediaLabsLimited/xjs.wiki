@@ -47,7 +47,7 @@ Other changes:
 
 **0.9.0** - October 30, 2015
 * basic DLL support
-  * basic framework-level function call for DLLs in the ScriptDlls folder
+  * basic framework-level function call for internal XSplit DLLs
   * documentation on existing DLL calls and notes on how to make DLLs
 
 **0.10.0** - no estimate for delivery yet
