@@ -6,6 +6,22 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ## Release Notes
 
+### 0.9.0 ([issues](https://github.com/xjsframework/xjs/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A0.9.0+))
+This milestone is primarily focused on exposing our internal DLLs for plugin developers to use. See our reference website for more details.
+
+Notable changes:
+* DLL support (#21). (This should address file-writing as requested in #7). Please take note of the current issues with DLLs as explained in our [DLL tutorial](http://dev.mat/git/xjsframework.github.io/tutorials.html#/dll)
+* Allow changing title of source properties dialog #31
+
+Breaking changes:
+* fix: item layout methods swapped top and left (#42). Rectangle.fromCoordinate now follows LTRB coordinate order instead of TLRB. This is in accordance with how XBC handles its coordinates. All future methods related to coordinates should follow this order as well.
+
+Other changes:
+* Documentation for DLL usage added to the website.
+* versioning improvements (#16). The framework will now be distributed with a version number.
+* full migration to TypeScript 1.6. This was previously prevented by the doc gen not being totally compatible. (#18)
+* refactored internal item get and set methods
+
 ### 0.8.0 ([issues](https://github.com/xjsframework/xjs/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A0.8.0+))
 This milestone marks our move from our internal issue tracking to Git issues, so not all issues may be found in the link above.
 
@@ -44,11 +60,6 @@ Other changes:
 * fix: typo with set background color window call
 
 ## Roadmap
-
-**0.9.0** - October 30, 2015
-* basic DLL support
-  * basic framework-level function call for internal XSplit DLLs
-  * documentation on existing DLL calls and notes on how to make DLLs
 
 **0.10.0** - no estimate for delivery yet
 * improved support for items:
