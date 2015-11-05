@@ -10,7 +10,7 @@ If you're interested in learning how to use the framework, please visit our [Git
 This milestone is primarily focused on exposing our internal DLLs for plugin developers to use. See our reference website for more details.
 
 Notable changes:
-* DLL support (#21). (This should address file-writing as requested in #7). Please take note of the current issues with DLLs as explained in our [DLL tutorial](http://dev.mat/git/xjsframework.github.io/tutorials.html#/dll)
+* DLL support (#21). (This should address file-writing as requested in #7). Please take note of the current issues with DLLs as explained in our [DLL tutorial](http://xjsframework.github.io/tutorials.html#/dll)
 * Allow changing title of source properties dialog #31
 
 Breaking changes:
