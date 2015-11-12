@@ -61,7 +61,22 @@ Other changes:
 
 ## Roadmap
 
-**0.10.0** - no estimate for delivery yet
+This section describes the major points of our plans for the framework. Only major issues/themes are listed here. If you check the [issue listing](https://github.com/xjsframework/xjs/issues), you can contribute to issues marked with the tag `help wanted`. 
+
+**0.10.0** - estimated December 3, 2015, with a new XBC developer build
+
+This version primarily addresses existing functionality of XSplit Broadcaster that may be exposed by the framework.
 * improved support for items:
   * adding of screen regions, images, and other media items to the stage
   * additional functionality for media items (playback/syncing methods) 
+  * adding game auto-detect to the stage
+* XSplit audio device setting fixes
+* Improvements to getting user identity for authentication to services
+
+**0.11.0** - no estimate for delivery yet
+
+This version brings many breaking changes. We've decided to standardize how functions are named. Hopefully this will reduce confusion when working with the framework as a developer, and when working with XBC as a user.
+* allow adding video playlist sources
+* standardize all naming with regards to sources ("items") and the source properties window ("source configuration window")
+* separate interface method documentation into their own pages, and let individual source types refer to these pages instead
+* allow scaffolding for ES2015-based projects [(issue)](https://github.com/xjsframework/generator-xjs/issues/1)
