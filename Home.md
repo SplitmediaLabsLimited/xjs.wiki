@@ -6,6 +6,9 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ## Release Notes
 
+### 0.9.1
+- hotfix for Dialog.getResult() due to certain ES6 functions not transpiled ([issue](https://github.com/xjsframework/xjs/issues/51))
+
 ### 0.9.0 ([issues](https://github.com/xjsframework/xjs/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A0.9.0+))
 This milestone is primarily focused on exposing our internal DLLs for plugin developers to use. See our reference website for more details.
 
