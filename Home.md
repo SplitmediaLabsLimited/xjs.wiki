@@ -15,6 +15,7 @@ Notable changes:
 
 Breaking changes:
 * fix: Setting the Primary Microphone/Speaker seems to destroy the primary audio devices (#41). Because of some limitations, modifications on the audio devices used by Broadcaster are now limited to a few functions. Check the API for more info
+* refactor: consistent use of "Id" instead of "ID". We now have getId() for Item instances (#28)
 
 Other changes:
 * fix: searching items by ID should be case insensitive (#33)
