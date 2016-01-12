@@ -6,6 +6,26 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ## Release Notes
 
+### 0.10.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.10.0))
+This milestone greatly improves feature parity between the framework and XSplit Broadcaster, especially with regards to adding new sources to the stage.
+
+Notable changes:
+* adding auto-detect game sources (#19), screen regions (#36), and images/media (#37) to the stage
+* improved support for DLLs with the XSplit's new DLL security scheme (#49)
+
+Breaking changes:
+* fix: Setting the Primary Microphone/Speaker seems to destroy the primary audio devices (#41). Because of some limitations, modifications on the audio devices used by Broadcaster are now limited to a few functions. Check the API for more info
+
+Other changes:
+* fix: searching items by ID should be case insensitive (#33)
+* added missing framework functions for manipulating media (#35), audio-related (#44) and camera sources (#47)
+* new events for extensions to detect when sources are highlighted, selected, etc. (#40)
+* fix: possible bugs when manipulating configuration object for sources (#43)
+* fix: automatically handle DPI-related bugs when setting a source's browser size (#45)
+* support for browserify bundler (#46)
+* fix: return XBC's application version for getVersion call (#48)
+* add refresh functionality for sources (#50)
+
 ### 0.9.1
 - hotfix for Dialog.getResult() due to certain ES6 functions not transpiled ([issue](https://github.com/xjsframework/xjs/issues/51))
 
@@ -65,16 +85,6 @@ Other changes:
 ## Roadmap
 
 This section describes the major points of our plans for the framework. Only major issues/themes are listed here. If you check the [issue listing](https://github.com/xjsframework/xjs/issues), you can contribute to issues marked with the tag `help wanted`. 
-
-**0.10.0** - estimated December 3, 2015, with a new XBC developer build
-
-This version primarily addresses existing functionality of XSplit Broadcaster that may be exposed by the framework.
-* improved support for items:
-  * adding of screen regions, images, and other media items to the stage
-  * additional functionality for media items (playback/syncing methods) 
-  * adding game auto-detect to the stage
-* XSplit audio device setting fixes
-* Improvements to getting user identity for authentication to services
 
 **0.11.0** - no estimate for delivery yet
 
