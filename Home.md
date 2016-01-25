@@ -6,6 +6,16 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ## Release Notes
 
+### 1.0.0 ([issues](https://github.com/xjsframework/xjs/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A1.0.0+))
+
+This is the official release of a stable version!
+
+- Added missing documentation and code samples, and improvements to other docs
+- all methods related to some ID are now changed to use the `Id` capitalization for consistency instead. Source.getId(), Source.getSceneId(), Scene.getById(), Scene.searchItemsById(), Scene.searchScenesByItemId(), CameraSource.getDeviceId(), AudioDevice.getId(), CameraDevice.getId(), MicrophoneDevice.getDisplayId()
+- all Item classes are now renamed to Source classes. Thus 'HtmlSource', 'GameSource', 'CameraSource', etc. (This was done to avoid confusion as to what an 'item' is.)
+- SourceConfigWindow is now renamed to SourcePropsWindow to better match our standard nomenclature
+- SourcePropsWindow's resizeConfig() and closeConfig() functions now renamed to resize() and close()
+
 ### 0.10.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.10.0))
 This milestone greatly improves feature parity between the framework and XSplit Broadcaster, especially with regards to adding new sources to the stage.
 
@@ -87,10 +97,5 @@ Other changes:
 
 This section describes the major points of our plans for the framework. Only major issues/themes are listed here. If you check the [issue listing](https://github.com/xjsframework/xjs/issues), you can contribute to issues marked with the tag `help wanted`. 
 
-**0.11.0** - no estimate for delivery yet
-
-This version brings many breaking changes. We've decided to standardize how functions are named. Hopefully this will reduce confusion when working with the framework as a developer, and when working with XBC as a user.
-* allow adding video playlist sources
-* standardize all naming with regards to sources ("items") and the source properties window ("source configuration window")
-* separate interface method documentation into their own pages, and let individual source types refer to these pages instead
-* allow scaffolding for ES2015-based projects [(issue)](https://github.com/xjsframework/generator-xjs/issues/1)
+1.1.0
+- to be planned
