@@ -6,6 +6,20 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ## Release Notes
 
+### 1.1.1 ([issues](https://github.com/xjsframework/xjs/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A1.1.0+))
+
+This release contains important bug fixes and feature requests.
+
+New features / improvements:
+- MediaSource now uses pixel shading deinterlace instead of standard deinterlace (#63)
+- Add crop methods for item sources (#54). This was a layout property missing from earlier releases.
+- Added new rotation and cropping methods for sources implementing the IItemLayout interface (#58). Additional notes: These enhanced functions do not only manipulate the underlying source property (crop, for instance), but also handle other related properties (such as position) so that it behaves similarly to the default Layout tab in XBC's source properties dialogs. For an example, see [getEnhancedRotate](http://xjsframework.github.io/api.html#/core/IItemLayout#getEnhancedRotate)
+- Custom transition support. (#55). This requires at least XBC 2.7.1602.0502. For more details, please check this [link](http://xjsframework.github.io/api.html#/core/Transition#getSceneTransitions)
+
+Other changes:
+- fix: getAsList method does not handle possible errors (#66)
+- fix: filterSources will not return sources from other scenes when executed in source properties window (#65)
+
 ### 1.0.0 ([issues](https://github.com/xjsframework/xjs/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A1.0.0+))
 
 This is the official release of a stable version!
