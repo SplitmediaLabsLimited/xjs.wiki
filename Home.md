@@ -111,5 +111,6 @@ Other changes:
 
 This section describes the major points of our plans for the framework. Only major issues/themes are listed here. If you check the [issue listing](https://github.com/xjsframework/xjs/issues), you can contribute to issues marked with the tag `help wanted`. 
 
-1.1.0
-- to be planned
+- After the release of stable v1, we have resolved to make releases smaller. Hopefully this will result in more regular updates.
+- Currently there are no specific planned milestones, but generally issues that require changes in the core application will take longer than issues we can already tackle with what he have.
+- If you have feature requests, or want to suggest something, file an issue! Or raise your concern at [Gitter](https://gitter.im/xjsframework/xjs); we might be able to prioritize your use case. If you simply want to chat about how you're using the framework, we'd love to hear it as well!
