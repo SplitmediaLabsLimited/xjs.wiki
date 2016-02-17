@@ -6,7 +6,7 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ## Release Notes
 
-### 1.1.1 ([issues](https://github.com/xjsframework/xjs/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A1.1.0+))
+### 1.1.0 ([issues](https://github.com/xjsframework/xjs/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A1.1.0+))
 
 This release contains important bug fixes and feature requests.
 
