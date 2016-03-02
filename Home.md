@@ -6,6 +6,32 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ## Release Notes
 
+### 1.2.0 ([issues](https://github.com/xjsframework/xjs/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A1.2.0))
+
+This release contains new features, as well as important fixes related to the usage of the Preview Editor.
+
+New features / improvements:
+
+- Allow adding video playlists programmatically (#39)
+- Add hardware encoder detection for Camera sources (#52). Since currently all camera sources that use hardware encoders are capture cards, then getting true for both CameraSource#isHardwareEncoder() and CameraSource#isActive() indicates high likelihood that a capture card is being used. Some older capture cards will return false on isHardwareEncoder(), however. Improvements will be made to improve detection.
+- Distributed builds are now minified (#52)
+- Add full dynamic color range to color interface (#57)
+- Add force deinterlace to Camera sources (#60)
+- Allow Media sources to get file information (#61). This includes codecs, bitrate, resolution, and others.
+- Scene load event for source plugins. (#70) Sources can now detect when their containing scene is being loaded.
+- Allow source plugins to register right click events (#71). However, disabling the source props window is currently not possible.
+- Additional detection for source being loaded in preview (#72). Source#getView() can be used together with the scene load event if necessary, as the event fires when the source is being loaded in the preview editor or the thumbnail view.
+
+
+Bugfixes:
+- Bugfixes related to the preview editor (#67). This should allow Source.getCurrentSource() to work properly in preview editor, and a related XBC change now assigns a different ID to sources in the preview editor. However, there are still issues with handling the source props when in the preview (#74).
+- Compatibility issue with webpack ts-loader (#68)
+
+
+Breaking changes:
+- We deprecated Environment.isSourceConfig() (#64). Use Environment.isSourceProps() instead. This is in line with #34.
+- Scene.getActiveScene() is now disabled for sources (#73). The original behavior was similar to Source#getScene(), and there is currently no way to detect the active scene from within sources.
+
 ### 1.1.0 ([issues](https://github.com/xjsframework/xjs/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A1.1.0+))
 
 This release contains important bug fixes and feature requests.
