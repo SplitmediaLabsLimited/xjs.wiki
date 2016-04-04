@@ -23,7 +23,7 @@ Other changes:
 - Add support for masking and edge effects (#59). This affects multiple source types. For the complete list of function calls, see [IItemEffect](http://xjsframework.github.io/api.html#/core/IItemEffect)
 - Allow modification of existing video playlist sources (#53)
 - bugfix: Avoid performing double URI decode for relevant calls (#77)
-- bugfix: Getching current source in Preview Editor can still fail on SourceProps window (#74)
+- bugfix: Fetching current source in Preview Editor can still fail on SourceProps window (#74)
 
 ### 1.2.0 ([issues](https://github.com/xjsframework/xjs/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A1.2.0))
 
