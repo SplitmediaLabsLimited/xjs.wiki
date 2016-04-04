@@ -11,7 +11,10 @@ If you're interested in learning how to use the framework, please visit our [Git
 This milestone cleans up some important edge cases, and implements some necessary functions for creating cleaner Extensions.
 
 Notable changes:
-- Extensions can now set their window titles (#81) and border options for the window (#76). These functions should ideally be done on startup.
+- Extensions can now set their window titles (#81) and border options for the window (#76). These functions should ideally be done on startup. **Known Issues:** 
+  1. Setting a window title for an extension does not update its name in the Permissions window.
+  2. Disabling the close button does not incur any visual changes.
+  3. Setting extension window border options sometimes requires dragging of the window first before the changes take effect.
 
 Other changes:
 - Release builds will now contain the license header (#75)
