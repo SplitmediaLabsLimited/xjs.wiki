@@ -6,6 +6,22 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ## Release Notes
 
+### 1.3.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.3.0))
+
+This milestone cleans up some important edge cases, and implements some necessary functions for creating cleaner Extensions.
+
+Notable changes:
+- Extensions can now set their window titles (#81) and border options for the window (#76). These functions should ideally be done on startup.
+
+Other changes:
+- Release builds will now contain the license header (#75)
+- Allow calling of global function calls declared on the window object for HTML sources (#69). This allows some level of inter-source communication. Extensions can also call these functions.
+- Add additional methods to the ScreenSource class (#62)
+- Add support for masking and edge effects (#59). This affects multiple source types. For the complete list of function calls, see [IItemEffect](http://xjsframework.github.io/api.html#/core/IItemEffect)
+- Allow modification of existing video playlist sources (#53)
+- bugfix: Avoid performing double URI decode for relevant calls (#77)
+- bugfix: Getching current source in Preview Editor can still fail on SourceProps window (#74)
+
 ### 1.2.0 ([issues](https://github.com/xjsframework/xjs/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3A1.2.0))
 
 This release contains new features, as well as important fixes related to the usage of the Preview Editor.
