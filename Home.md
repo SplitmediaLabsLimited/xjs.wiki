@@ -6,6 +6,28 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ## Release Notes
 
+### 1.4.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.4.0))
+
+This release contains new features, enhancements and important fixes.
+
+Notable changes:
+- Compatibility for XBC Global sources build (#85).
+The changes on this item covers the bugs and incompatibilities caused by the changes in XBC core and the handling of the “video item” instead of sources. For more information, please consult [this page](http://xjsframework.github.io/tutorials.html#/sourceplugins).
+  1. Add functionality to framework to convert any source to a global source, or reverse the process (#86)
+  2. Deprecated (`Source`) methods. Use (`Item`) methods instead. Most of the Source methods should still generally work on the latest XBC build.
+
+New features / improvements:
+- Add method that emits events for stream-start and stream-end (#5).
+- Apply name change to all items sharing the same source (#95).
+- Allow unzipping files through XjsEx.dll (#79).
+
+Bugfix and Other changes:
+- Bugfix related to toXML method (#89). This is a minor update for this method to handle the variables properly.
+- Update sample plugins in the website (#93). The update should generally let the plugins work for both the XBC 2.7 and 2.8 versions.
+- Bugfix for source-list-select event on the latest XBC(2.8) version (#94).
+- Bugfix on the error handling if there are more than 12 scenes in support for XBC 2.8 (#96). This also includes the addition of a method that fetches the actual number of scenes available through Scene.getSceneCount().
+
+
 ### 1.3.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.3.0))
 
 This milestone cleans up some important edge cases, and implements some necessary functions for creating cleaner Extensions.
