@@ -14,7 +14,7 @@ Notable changes:
 - Compatibility for XBC Global sources build (#85).
 The changes on this item covers the bugs and incompatibilities caused by the changes in XBC core and the handling of the “video item” instead of sources. For more information, please consult [this page](http://xjsframework.github.io/tutorials.html#/sourceplugins).
   1. Add functionality to framework to convert any source to a global source, or reverse the process (#86)
-  2. Deprecated (`Source`) methods. Use (`Item`) methods instead. Most of the Source methods should still generally work on the latest XBC build.
+  2. Deprecated `Source` methods. Use `Item` methods instead. Most of the Source methods should still generally work on the latest XBC build.
 
 New features / improvements:
 - Add method that emits events for stream-start and stream-end (#5).
