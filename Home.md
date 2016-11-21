@@ -8,7 +8,7 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ### 1.4.1 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aissue+milestone%3A1.4.1))
 
-This release contains specifically selected new features, and important fixes.
+This release contains specifically-selected new features, and important fixes.
 
 New features / improvements:
 - Add functionality that emits events when scenes are added / deleted (#98).
