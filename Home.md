@@ -196,6 +196,6 @@ Other changes:
 
 This section describes the major points of our plans for the framework. Only major issues/themes are listed here. If you check the [issue listing](https://github.com/xjsframework/xjs/issues), you can contribute to issues marked with the tag `help wanted`. 
 
-- After the release of stable v1, we have resolved to make releases smaller. Hopefully this will result in more regular updates.
-- Currently there are no specific planned milestones, but generally issues that require changes in the core application will take longer than issues we can already tackle with what he have.
+- Upcoming 1.5.0 aims to make usability of the framework easier, especially with regards to linked sources. It should also include compatibility fixes with internal changes within XSplit 2.9.
+- `xjs@1.6.0` will address two things primarily: 1) control over recordings and streams, and 2) ability to call XSplit methods remotely.
 - If you have feature requests, or want to suggest something, file an issue! Or raise your concern at [Gitter](https://gitter.im/xjsframework/xjs); we might be able to prioritize your use case. If you simply want to chat about how you're using the framework, we'd love to hear it as well!
