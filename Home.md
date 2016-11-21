@@ -16,8 +16,8 @@ New features / improvements:
 
 Bugfix and Other changes:
 - Bugfixes related to items and the XBC preview editor where:
--- calling `getSceneId` from items loaded in the preview editor returns NaN (#113)
--- items swapped from the preview editor can no longer save configuration (#118)
+  1. calling `getSceneId` from items loaded in the preview editor returns NaN (#113)
+  2. items swapped from the preview editor can no longer save configuration (#118)
 - Bugfix for `setItemOrder` reloading items and disconnecting camera sources (#106). This bugfix is done in coordination with the core XBC product. 
 - Bugfix for calling `getId` method on `CameraDevices` having ampersand (&) on their device IDs converting said character into “&amp;” (#116).
 - Bugfix on HTMLItem's `setURL` method not automatically affixing browser configuration (#117)
