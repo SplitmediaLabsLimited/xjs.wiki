@@ -6,6 +6,24 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ## Release Notes
 
+### 1.4.1 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aissue+milestone%3A1.4.1+is%3Aclosed))
+
+This release contains some new features, and important fixes.
+
+New features / improvements:
+- Add functionality that emits events when scenes are added / deleted (#98).
+- Add funtionality to delete videoitems (#107).
+
+Bugfix and Other changes:
+- Bugfixes related to items and the XBC preview editor where:
+-- calling `getSceneId` from items loaded in the preview editor returns NaN (#113)
+-- items swapped from the preview editor can no longer save configuration (#118)
+- Bugfix for `setItemOrder` reloading items and disconnecting camera sources (#106). This bugfix is done in coordination with the core XBC product. 
+- Bugfix for calling `getId` method on `CameraDevices` having ampersand (&) on their device IDs converting said character into “&amp;” (#116).
+- Bugfix on HTMLItem's `setURL` method not automatically affixing browser configuration (#117)
+- Document change to properly reflect the return of the DLL class `call` method (#110). Return is listed as string when it should have been a promise.
+
+
 ### 1.4.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.4.0))
 
 This release contains new features, enhancements and important fixes.
