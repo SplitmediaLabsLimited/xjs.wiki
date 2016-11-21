@@ -11,7 +11,7 @@ If you're interested in learning how to use the framework, please visit our [Git
 This release contains specifically-selected new features, and important fixes.
 
 New features / improvements:
-- Add functionality that emits events when scenes are added / deleted (#98).
+- Add method that emits events when scenes are added / deleted (#98).
 - Add funtionality to delete videoitems (#107).
 
 Bugfix and Other changes:
