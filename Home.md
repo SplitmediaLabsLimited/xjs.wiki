@@ -6,7 +6,7 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ## Release Notes
 
-### 2.0.0
+### 2.0.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aissue+milestone%3A2.0.0))
 
 This release reflects the changes to XSplit 2.9, which introduces linked property and and contains breaking changes from xjs 1.4.1. Also, 2.0 encourages manipulating 
 
