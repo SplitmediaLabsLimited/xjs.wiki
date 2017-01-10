@@ -1,4 +1,4 @@
-# XSplit JS Framework 2.0
+# XSplit JS Framework Version 2
 
 Welcome to the Wiki. This is where we post our release notes for new releases, and outline our software roadmap for upcoming features.
 
