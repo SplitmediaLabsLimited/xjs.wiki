@@ -1,10 +1,29 @@
-# XSplit JS Framework Version 2
+# XSplit JS Framework 2.0
 
 Welcome to the Wiki. This is where we post our release notes for new releases, and outline our software roadmap for upcoming features.
 
 If you're interested in learning how to use the framework, please visit our [Github Page](xjsframework.github.io) instead.
 
 ## Release Notes
+
+### 2.1.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aissue+milestone%3A2.1.0))
+This release is mainly focused on adding the ability to Start and Stop Stream through the framework and the ability to pause or unpause a Local Recording.
+
+Features and Improvement:
+- Added Output class that handles Start/Stop stream and Pause/Unpause local recording.
+  1. Output class also includes Output#getOutputList method that fetches all available/installed outputs on your XBC.
+  2. For additional information and guide on how to use this you can check the ([Tutorial](www.google.com)) or directly go to the ([API](www.google.com)).
+- Updated the class name of Channel into StreamInfo to properly represent the Class as a means to get details about the stream.
+  1. Added the StreamInfo.getBandwidth that shows the average current bandwidth usage of the stream.
+- Add Extension.getId, allowing extensions to get it’s Id that could be used for getting the available Output list.
+- Add audio, video and output encoded values in StreamInfo class passed by stream-end event of ChannelManager.
+
+Bufix and other Changes:
+- Fix App.getFrameTime typo error on code to be similar with the documentation. (#127)
+- Fix mono mix value defaults to 0 when setting the value of mic/speaker. (#126)
+- Stats for Channel passed on ChannelManager Class for stream-end events now contain more information
+such as audio, video and output encoded values. (#114)
+
 
 ### 2.0.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aissue+milestone%3A2.0.0))
 
