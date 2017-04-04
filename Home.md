@@ -6,6 +6,25 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ## Release Notes
 
+### 2.2.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aissue+milestone%3A2.2.0))
+This release is focused on the addition of Remote xjs to the framework. The goal here is to allow developers to easily develop HTML pages that can perform XSplit method calls remotely.
+
+New Feature:
+* Added Remote Class that works as middleware for communication for a remote and proxy xjs(#121)
+  1. Rework on some of the internals to handle calls from a remote to a proxy and vice versa
+  2. Differentiation of Remote, Proxy and Local mode
+  3. Serializing of xjs calls to be sent through the network to an XSplit extension configured to be a proxy
+
+This feature is still in its **BETA** phase and there might still be instances/methods that may not be handled properly. For more information and tutorial on how to use this, please check  our [API](http://xjsframework.github.io/api.html#/internal/Remote) and [Remote](http://xjsframework.github.io/tutorials.html#/remotexjs) xjs tutorial page.
+
+Improvement:
+* Allow browser sources to render up to 60fps(#129)
+   1. For additional information on how to set browser fps to 60, please check the [Tutorial](http://xjsframework.github.io/tutorials.html#/60fps)
+
+Bugfix:
+* Fix streamTime unit is not in microsecond(#130)
+* Fix getBandwidthUsage not returning any value(#134)
+
 ### 2.1.1
 Minor patch update to handle a minor issue on handling local recording.
 
