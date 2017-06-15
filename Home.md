@@ -6,6 +6,28 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ## Release Notes
 
+### 2.3.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aissue+milestone%3A2.3.0))
+This release focuses on delivering new features, improvements, and bug fixes, but is primarily aimed at making the documentation more friendly to novice developers who want to make simple plugins for their XSplit streams.
+
+New Features:
+* Added `recording-renamed` event on [Channel Manager](http://xjsframework.github.io/api.html#/core/ChannelManager) Class that provides a recording information containing the complete file path of the recording(#91)
+  1. Recording information contains file path, oldName, and newName
+* Added a listener to item property change(#104)
+* Allow hidden plugins to make noise(#131)
+* Get GOP drops on StreamInfo Class(#133)
+
+Improvements:
+* Add a new source to any scene instead of just the current scene(#83)
+* Minified build for es2015 output(#138)
+  1. This targets those who want to use xjs as a JS module import without adding TypeScript to the build system. We already supply an xjs-es2015.js output and is now adding a minified version of this.
+* Avoid overriding global callbacks(#137)
+
+Bugfix:
+* Sources-list events not firing in XSplit Broadcaster 2.9(#124)
+* Handle special case for transparent/no color for utility Color class and get/setBorderColor(#141)
+* Same toString and toTransitionKey returns for RE3 (non-stinger) transition objects from Transition.getSceneTransitions(#146)
+* Some source interface classes don’t follow special process for source method(#149)
+
 ### 2.2.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aissue+milestone%3A2.2.0))
 This release is focused on the addition of Remote xjs to the framework. The goal here is to allow developers to easily develop HTML pages that can perform XSplit method calls remotely.
 
