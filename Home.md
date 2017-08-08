@@ -97,7 +97,7 @@ Bugfix and Other changes:
 - Bugfix Having XJS framework on an HTML and an iframe within it may cause wrong videoitem properties to be returned.(#112)
 - Always ensure dropped frames, encoded frames and stream time parameters for stream-end event to be number type
 - Replace non-existent Scene.getId with getting static value of _id for setActiveScene
-- Reject when scene is not in scene pool for getByIdAsync, instead of returning undefined
+- Reject when scene is not in scene pool for getById, instead of returning undefined
 - Reject when non-integer number is used for setActiveScene
 - Exclude Intel realsense from camera listing
 - Consider preset's defpos in assigning position to gamesource autoDetect
@@ -113,3 +113,7 @@ Bugfix and Other changes:
 - Ensure that subscription to EventManager is done only once
 - Throws errors when window classes are called not from their respective environments
 - Include scene-load in list of supported events for SourcePluginWindow
+
+Deprecated methods:
+- Environment.isSourceConfig use **Environment.isSourceProps**
+- Scene.getByIdAsync use **Scene.getById**
