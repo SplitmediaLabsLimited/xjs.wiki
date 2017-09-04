@@ -2,7 +2,7 @@
 
 Welcome to the Wiki. This is where we post our release notes for new releases, and outline our software roadmap for upcoming features.
 
-If you're interested in learning how to use the framework, please visit our [Github Page](xjsframework.github.io) instead.
+If you're interested in learning how to use the framework, please visit our [Github Page](http://www.xjsframework.github.io) instead.
 
 ## Release Notes
 
