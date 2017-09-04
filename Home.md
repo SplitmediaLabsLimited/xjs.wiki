@@ -6,6 +6,32 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ## Release Notes
 
+### 2.4.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.4.0))
+This release is focuses on improvement on the documentation and fixes on missing functions on a couple of Classes, but also includes a new feature and enhancement that would improve functionality on Scene layout and streaming.
+
+New Feature:
+* [ItemLayout](http://xjsframework.github.io/api.html#/core/IItemLayout) methods to set item z-order(#161)
+  1. bringToFront (absolute front)
+  2. sendToBack (absolute back)
+  3. bringForward (front, one level)
+  4. sendBackward (back, one level)
+
+Enhancement:
+* Start stream while suppressing pre-stream dialogs(#157)
+  1. [Outputs.startBroadcast()](http://xjsframework.github.io/api.html#/core/Output#startBroadcast) now accepts an optional JSON object argument to indicate a certain flag that would bypass the showing of pre-stream dialogs.
+
+Bugfix:
+* Erroneous values when dealing with multiple videoitem's properties(#153)
+* HtmlSource class is missing the call function(#155)
+* ScreenSource class only contains Source functions(#156)
+* VideoPlaylist class is missing the SourcePlayback and IAudio functions(#164)
+
+Documentation:
+* Output and StreamInfo documentation update(#151)
+  1. This gives more detail on how StreamInfo and Output could be used together for functionality and detail.
+* Missing MaskEffect Enum in documentation(#162)
+
+
 ### 2.3.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aissue+milestone%3A2.3.0))
 This release focuses on delivering new features, improvements, and bug fixes, but is primarily aimed at making the documentation more friendly to novice developers who want to make simple plugins for their XSplit streams.
 
