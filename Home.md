@@ -15,13 +15,13 @@ New Feature:
   1. A new static [`getAvailableScreens`](http://xjsframework.github.io/api.html#/system/System#getAvailableScreens) method that returns an array of available screen windows that you can add to XBC
   2. Screen instances from `getAvailableScreens` can be added using the [`addToScene`](http://xjsframework.github.io/api.html#/system/Screen#addToScene) method
   3. A static [`addToScene`](http://xjsframework.github.io/api.html#/system/Screen#addToScene) method is added to Screen to provide an option to fire the screen selector.
-* Remove video item function(#159)
-* Check browser source optimization(#167)
-* Language change event listener (#168)
-* Get rendered frames(fps)(#170)
+* Remove video item function [`remove`](http://xjsframework.github.io/api.html#/core/Item#remove)(#159)
+* Check browser source optimization[`isBrowserOptimized`](http://xjsframework.github.io/api.html#/core/HtmlSource#isBrowserOptimized) (#167)
+* Language change event listener [LanguageInfo class](http://xjsframework.github.io/api.html#/core/LanguageInfo)(#168)
+* Get rendered frames[`getFPS`](http://xjsframework.github.io/api.html#/core/Item#getFPS)(#170)
 
 Enhancement
-* Standardization of Scene methods(#165)
+* Standardization of [Scene methods](http://xjsframework.github.io/api.html#/core/Scene)(#165)
   1. Add `getSceneIndex` and `getSceneUid`, and deprecated `getSceneNumber`
   2. Add `getBySceneIndex` and `getBySceneUid`, and depreacate `getById`
 * Improve error messages to provide more information about the error(#169)
