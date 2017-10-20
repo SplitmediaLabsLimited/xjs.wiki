@@ -6,6 +6,35 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ## Release Notes
 
+### 2.5.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.5.0))
+
+This release presents multiple new features that provides additional information to your sources, and enhancements on the Scene methods to standardize how we handle and provide scenes, while addressing Scene method error while on using XBC on split mode.
+
+New Feature:
+* Additional Flexibility when adding Screen Capture(#82)
+  1. A new static [`getAvailableScreens`](http://xjsframework.github.io/api.html#/system/System#getAvailableScreens) method that returns an array of available screen windows that you can add to XBC
+  2. Screen instances from `getAvailableScreens` can be added using the [`addToScene`](http://xjsframework.github.io/api.html#/system/Screen#addToScene) method
+  3. A static [`addToScene`](http://xjsframework.github.io/api.html#/system/Screen#addToScene) method is added to Screen to provide an option to fire the screen selector.
+* Remove video item function(#159)
+* Check browser source optimization(#167)
+* Language change event listener (#168)
+* Get rendered frames(fps)(#170)
+
+Enhancement
+* Standardization of Scene methods(#165)
+  1. Add `getSceneIndex` and `getSceneUid`, and deprecated `getSceneNumber`
+  2. Add `getBySceneIndex` and `getBySceneUid`, and depreacate `getById`
+* Improve error messages to provide more information about the error(#169)
+
+Bugfix
+* Scene methods and event handling on Split Mode(#140)
+  1. This fixes instances where methods return errors and  events are not fired when using Split Mode.
+* Unable to replace device of Live sources(Camera/Audio) via setValue(#160)
+
+Documentation
+* Additional information on developing sources([Source Properties](http://xjsframework.github.io/tutorials.html#/sourceconfig)).
+* Update links and correctly target pages.
+
 ### 2.4.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.4.0))
 This release is focuses on improvement on the documentation and fixes on missing functions on a couple of Classes, but also includes a new feature and enhancement that would improve functionality on Scene layout and streaming.
 
