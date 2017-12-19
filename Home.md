@@ -6,6 +6,19 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ## Release Notes
 
+### 2.6.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aclosed+is%3Aissue+milestone%3A2.6.0))
+
+This release focuses on bug fixes and enhancements that would handle different scenarios where the framework is loaded/used(i.e Remote connections).
+
+Enhancement
+* Allow server-side-rendering support for XJS framework (#177)
+* Read-only property for source loaded state (#179)
+
+Bugfix
+* Proper type handling for invalid values on setValue for ImageSource and AudioSource (#176)
+* Missing Remote Handlers for Event Manager and Channel Manager (#181)
+* getSceneId in preview returns NaN [Regression] (#180)
+
 ### 2.5.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.5.0))
 
 This release presents multiple new features that provides additional information to your sources, and enhancements on the Scene methods to standardize how we handle and provide scenes, while addressing Scene method error while on using XBC on split mode.
