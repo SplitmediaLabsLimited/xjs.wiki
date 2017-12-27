@@ -10,7 +10,7 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 This release focuses on bug fixes and enhancements that would handle different scenarios where the framework is loaded/used(i.e Remote connections).
 
-_Also, the changes in this version strictly enforces all environment checking, initialization, and other xjs calls should be done after `ready`._
+**_Also, the changes in this version implements strict enforcement of xjs, having all environment checking, initialization, and other xjs calls should be done after `ready`._**
 
 Enhancement
 * Allow server-side-rendering support for XJS framework (#177)
