@@ -8,7 +8,7 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ### 2.6.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aclosed+is%3Aissue+milestone%3A2.6.0))
 
-This release focuses on bug fixes and enhancements that would handle different scenarios where the framework is loaded/used(i.e Remote connections).
+This release focuses on bug fixes and enhancements that would handle different scenarios where the framework is loaded/used(i.e Remote connections). Also, the changes in this version now strictly enforces all Environment checking, initialization, and other xjs calls should be done after `ready`.
 
 Enhancement
 * Allow server-side-rendering support for XJS framework (#177)
