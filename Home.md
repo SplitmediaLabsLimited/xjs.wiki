@@ -6,6 +6,40 @@ If you're interested in learning how to use the framework, please visit our [Git
 
 ## Release Notes
 
+### 2.7.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aclosed+is%3Aissue+milestone%3A2.7.0))
+
+This release tackles different fixes on the framework, together with enhancements and features for that provides more information and better handling of events that will be very useful for plugins.
+
+New Features and Enhancements
+* Scene thumbnail (#136)
+  * A new `Thumbnail` class that allows you to acquire a base64 PNG thumbnail of a scene.
+* Add the Scene’s unique Id when firing the `scene-add` and `scene-delete` events  (#193)
+* Added `getDisplayName` method on the Output class (#194)
+  * The names being returned in `getOutputList` are the actual channel names while the ones listed in the Output menu are their corresponding display names.
+* Implement event for loading a scene from a file (#195)
+* Add a rejection notice for invalid UID parameter on `Scene.getBySceneUid` (#196)
+* Add property `types` in package.json (#188)
+
+
+Bugfix
+* Handle channel names with xml-encoded characters on outputs (#194)
+* `addToScene()` method for System/Screen adds to live on Split mode(#183)
+* `item.getSource` doesn’t properly resolve the source type (#185)
+* Properly subscribe to `item-destroyed` event (#186)
+  * Item-destroyed event is not being called if you are not subscribe to any other event that listens to ItemSubscribeEvent
+* Getting the `sceneId` for multiple scenes return with the same `sceneId` (#187)
+* Implement `scene-add` and `scene-delete` events for all scenarios (#191)
+  * Here are other scenarios where scene add/delete should fire:
+    * scene add by New Scene in XBC
+    * scene add by Duplicate Scene in XBC
+    * scene add when setting active scene to non-existing scene
+    * any other API call which may remove or add scene
+    * scene delete by Delete Scene in XBC (I'm guessing via API)
+    * scenario when deleting the only scene, wherein current scene is deleted, then a new scene is added (no events for both, except when pressing delete
+* Item-destroyed event does not trigger when deleting an item after accessing its properties (#192)
+
+
+
 ### 2.6.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aclosed+is%3Aissue+milestone%3A2.6.0))
 
 This release focuses on bug fixes and enhancements that would handle different scenarios where the framework is loaded/used(i.e Remote connections).
