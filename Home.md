@@ -4,6 +4,15 @@ Welcome to the Wiki. This is where we post our release notes for new releases, a
 
 If you're interested in learning how to use the framework, please visit our [Github Page](http://xjsframework.github.io) instead.
 
+## Development Roadmap
+
+We are hard at work to develop the next version of xjs (`3.0.0`). The goals for this is version are threefold:
+- modernize the library: ensure good support across different possible JS development configurations, update our internal workflows and the Typescript dependency
+- create a leaner, cleaner API: the current API feels bloated due to arguably excessive abstraction of the core Broadcaster API that `xjs` is meant to wrap. We are trying out much smaller rewrites of a subset of core APIs in our internal projects to determine ease of use for developers.
+- improve our documentation system: we are exploring trade-offs with changing our docgen tool, as we'd like to make it easier to navigate through our now cluttered API documentation.
+
+`xjs@3.0.0` will probably break a lot of existing code but it will be a while yet until we can confidently release. In the meantime, we will continue to release bugfixes and potentially new features in `2.x.x` versions until we deem it necessary to drop support for this major version.
+
 ## Release Notes
 
 ### 2.7.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aclosed+is%3Aissue+milestone%3A2.7.0))
