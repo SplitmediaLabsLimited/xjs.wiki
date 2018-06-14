@@ -15,6 +15,26 @@ We are hard at work to develop the next version of xjs (`3.0.0`). The goals for 
 
 ## Release Notes
 
+### 2.8.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aclosed+is%3Aissue+milestone%3A2.8.0))
+
+This release mainly deals on fixes for the remote functionality of the framework, together with some enhancements and features.
+
+New Features and Enhancements
+* Support for re-initialization of `sendMessage` method used by Remote (#199)
+* Push-to-live event (#201)
+  * This is called when pushing changes from the preview editor into the main view
+* Native resolution of camera and game sources (#207)
+
+Bugfix
+* Scene-add and scene-delete events do not fire on Remote (#197)
+* Possible cause for memory leak (#202)
+  * Callback functions for Broadcaster API calls are not being disposed after resolving them
+* Internal getGlobalProperty call not resolving when accessed internally by Remote.type proxy (#205)
+* ChannelManager does not have an `off` method
+  * Previously, you can only subscribe via `on`, but no means of unsubscribing
+
+
+
 ### 2.7.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aclosed+is%3Aissue+milestone%3A2.7.0))
 
 This release tackles different fixes on the framework, together with enhancements and features for that provides more information and better handling of events that will be very useful for plugins.
