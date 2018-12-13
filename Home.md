@@ -19,15 +19,14 @@ We are hard at work to develop the next version of xjs (`3.0.0`). The goals for 
 
 This release adds extensibility to the framework along with several bugfixes dealing with code efficiency.
 
-
 New Features and Enhancements
 * Allow `addToScene` calls to return UIDs of newly added sources
-    This is by default disabled and can be enabled via adding an object argument in the `xjs.ready` call having a property `listenToItemAdd`. 
+  * This is by default disabled and can be enabled via adding an object argument in the `xjs.ready` call having a property `listenToItemAdd`. 
 * Expose `exec` internal function
-  * This enables developer to use the internal callback implementation of XJS, therefore providing them an alternative to use the native Broadcaster API. This is also especially helpful to support newly created properties and methods without waiting for changes in the XJS framework itself.
-* Add new parameter on NewDialog for cookie configuration
+  * This enables developers to use the internal callback implementation of XJS, therefore providing them an alternative to use the native Broadcaster API. This is also especially helpful in supporting newly created and yet-to-be abstracted Broadcaster properties and methods without waiting for changes in the XJS framework itself.
+* Add new parameter on NewDialog for cookie configuration for setting cookie path
 * Ability to defer plugin-load in ready call
-  * This is also disabled by default and also can be enabled via adding an object argument in the `xjs.ready` call, this time by having a property `deferLoad`. 
+  * This is also disabled by default and also can be enabled via adding an object argument in the `xjs.ready` call, this time by having a property `deferLoad`. Helpful in situations where several calculations needed by UI are done before showing the plugin configuration HTML
 
 Bugfix
 * Change getVersion regular expression in line with XBC useragent format change
