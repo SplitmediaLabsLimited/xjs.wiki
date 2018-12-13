@@ -15,6 +15,27 @@ We are hard at work to develop the next version of xjs (`3.0.0`). The goals for 
 
 ## Release Notes
 
+### 2.9.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aclosed+is%3Aissue+milestone%3A2.9.0))
+
+This release adds extensibility to the framework along with several bugfixes dealing with code efficiency.
+
+
+New Features and Enhancements
+* Allow `addToScene` calls to return UIDs of newly added sources
+    This is by default disabled and can be enabled via adding an object argument in the `xjs.ready` call having a property `listenToItemAdd`. 
+* Expose `exec` internal function
+  * This enables developer to use the internal callback implementation of XJS, therefore providing them an alternative to use the native Broadcaster API. This is also especially helpful to support newly created properties and methods without waiting for changes in the XJS framework itself.
+* Add new parameter on NewDialog for cookie configuration
+* Ability to defer plugin-load in ready call
+  * This is also disabled by default and also can be enabled via adding an object argument in the `xjs.ready` call, this time by having a property `deferLoad`. 
+
+Bugfix
+* Change getVersion regular expression in line with XBC useragent format change
+* Inefficient `static getCurrentSource` function for `Source`
+* getCurrentSource returns basic Source object, not the type-specific ones
+* Register sources list events regardless of mode
+* Inconsistent escaping for active streams, output plugins, and channels
+
 ### 2.8.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aclosed+is%3Aissue+milestone%3A2.8.0))
 
 This release mainly deals on fixes for the remote functionality of the framework, together with some enhancements and features.
