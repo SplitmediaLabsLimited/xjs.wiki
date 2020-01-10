@@ -15,7 +15,7 @@ We are hard at work to develop the next version of xjs (`3.0.0`). The goals for 
 
 ## Release Notes
 
-### 2.9.1([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aclosed+is%3Aissue+milestone%3A2.9.1))
+### 2.9.1 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aclosed+is%3Aissue+milestone%3A2.9.1))
 This release mostly contains ad hoc features, improvements, and bugfixes especially for use in our very own plugins.
 
 New Features and Enhancements
