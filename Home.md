@@ -15,6 +15,24 @@ We are hard at work to develop the next version of xjs (`3.0.0`). The goals for 
 
 ## Release Notes
 
+### 2.9.1([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aclosed+is%3Aissue+milestone%3A2.9.1))
+This release mostly contains ad hoc features, improvements, and bugfixes especially for use in our very own plugins.
+
+New Features and Enhancements
+* Create generic item as fallback
+  * The latest XBC recently added several source/item types such as Groups and Scene sources. This change doesn't necessarily expose their specific properties but at least provides a fallback for every new source/item types so their general properties, such as value, name, kept-loaded state, etc. can still be accessed.
+  * Note: On the earlier-mentioned new source types, actual support for them will be for the next milestone, which hopefully will come a whole lot earlier when compared to this release.
+* Provision for setting window params for NewDialog
+  * This provides window customizations for dialogs even before it is spawned.
+* Expose audio properties for the VideoPlaylist source
+
+Bugfix
+* Unable to get items present within a group source.
+  * This only handles listings from `Scene.getItems()`, `Scene.getSources()`, `Source.getAllSources()` to include items found within group sources. As noted above in features, proper support for group sources will be for the next release.
+* Prolonged resolution of Output instance method `getDisplayName` promise
+
+
+
 ### 2.9.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aclosed+is%3Aissue+milestone%3A2.9.0))
 
 This release adds extensibility to the framework along with several bugfixes dealing with code efficiency.
@@ -35,6 +53,7 @@ Bugfix
 * Register sources list events regardless of mode
 * Inconsistent escaping for active streams, output plugins, and channels
 
+
 ### 2.8.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aclosed+is%3Aissue+milestone%3A2.8.0))
 
 This release mainly deals on fixes for the remote functionality of the framework, together with some enhancements and features.
@@ -52,7 +71,6 @@ Bugfix
 * Internal getGlobalProperty call not resolving when accessed internally by Remote.type proxy (#205)
 * ChannelManager does not have an `off` method
   * Previously, you can only subscribe via `on`, but no means of unsubscribing
-
 
 
 ### 2.7.0 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aclosed+is%3Aissue+milestone%3A2.7.0))
