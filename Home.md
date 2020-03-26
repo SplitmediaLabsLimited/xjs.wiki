@@ -35,7 +35,7 @@ New Features and Enhancements
 * Ability to assign a scene for recording
 * Static methods to pause, unpause, start and stop local recordings
 * Method to get current language
-  * Language-change event together with the changed language has been added since XJS 2.7, but no on-demand way of getting it until recent addition to XBC
+  * Language-change event together with the changed language has been added since XJS 2.7, but no on-demand way of getting it until added recently to XBC
 * Additional settings for GameSource
   * This includes gamesource transparency, and game fps capping
 * Refactor on usage of scene UID or scene index on different versions of XBC
