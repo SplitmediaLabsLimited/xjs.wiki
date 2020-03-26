@@ -15,13 +15,40 @@ We are hard at work to develop the next version of xjs (`3.0.0`). The goals for 
 
 ## Release Notes
 
+### 2.10.0 ([issues](https://github.com/xjsframework/xjs/milestone/25))
+This release adds direct support for the newest features of XSplit Broadcaster (v.3.9 at the time of release)
+
+New Features and Enhancements
+* Support for GroupItems
+  * Release 2.9.1 initially provided a GenericItem fallback for new and still to be supported new ItemsTypes. As promised, this release provides full support for GroupItems, including creating and adding GroupItems into scenes, getting, adding and removing child items, knowing if an Item belongs to a group, and its parent Item, and searching only for non-Child items within a scene.
+* Support for SceneSources/SceneItems
+  * Also promised as a follow-up for last release, is full support for SceneSources/SceneItems. This includes getting and setting which it is assigned to, as well as a special `LiveScene` Scene object which denotes to whatever scene is currently active.
+* Support for ReplaySources/ReplayItems
+  * This includes ability to get and set the channel it connects to, as well the replay duration and the hotkey to trigger it.
+* Support for Filters
+  * One of the cooler features of the latest XBC version is the ability to add post-processing shader effects to videoitems, which is now also supported in the XJS Framework.
+* Support for Scene presets
+  * This includes functionalities such as adding, removing and switching presets. This also provides methods to get/set transition time and transition easing function.
+* Support for enabling/disabling noise suppression in XBC Microphone device
+* Ability to assign transition effects per scene
+  * XBC now provides a way to override the general transition (transition function and time) settings and assign any setting to any scene
+* Ability to assign a scene for recording
+* Static methods to pause, unpause, start and stop local recordings
+* Method to get current language
+  * Language-change event together with the changed language has been added since XJS 2.7, but no on-demand way of getting it until recent addition to XBC
+* Additional settings for GameSource
+  * This includes gamesource transparency, and game fps capping
+* Refactor on usage of scene UID or scene index on different versions of XBC
+
+
+
 ### 2.9.1 ([issues](https://github.com/xjsframework/xjs/issues?q=is%3Aclosed+is%3Aissue+milestone%3A2.9.1))
 This release mostly contains ad hoc features, improvements, and bugfixes especially for use in our very own plugins.
 
 New Features and Enhancements
 * Create generic item as fallback
   * The latest XBC recently added several source/item types such as Groups and Scene sources. This change doesn't necessarily expose their specific properties but at least provides a fallback for every new source/item types so their general properties, such as value, name, kept-loaded state, etc. can still be accessed.
-  * Note: On the earlier-mentioned new source types, actual support for them will be for the next milestone, which hopefully will come a whole lot earlier when compared to this release.
+  * Note: On the earlier-mentioned new source types, actual support for them will be for the next milestone, which hopefully will come a whole lot earlier as compared to this release.
 * Provision for setting window params for NewDialog
   * This provides window customizations for dialogs even before it is spawned.
 * Expose audio properties for the VideoPlaylist source
