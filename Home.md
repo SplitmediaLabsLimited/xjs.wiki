@@ -15,6 +15,24 @@ We are hard at work to develop the next version of xjs (`3.0.0`). The goals for 
 
 ## Release Notes
 
+### 2.10.2 ([issues](https://github.com/xjsframework/xjs/milestone/29))
+This release handles several bugfixes and inconsistencies within the framework and standardizes most of its functionalities with that of the source properties dialog
+
+Minor Features and Enhancements
+* Allow duplicate item call to return the new item created
+  * Release 2.9.0 introduced the xjs.ready argument `listenToItemAdd` which when enabled, allows `addToScene` calls to return the UIDs of newly added sources. This release brings that change into the Item class `duplicate` call, which, when `listenToItemAdd` is set to true, returns the newly created Item object, instead of original object.
+* Ability to check for availability of source for file itemtypes
+* Ability to refresh source on show and on scene enter
+* Ability to refresh source on show and on scene enter
+* Expose MicrophoneDevice name via `getName`
+
+Bugfix
+* Names of sources are not being updated on item/value change
+* Several issues on case-sensitive regex matching
+* Update `prop:FilePlaylist` alongside `prop:item` when changing value for MediaSources
+
+
+
 ### 2.10.0 ([issues](https://github.com/xjsframework/xjs/milestone/25))
 This release adds direct support for the newest features of XSplit Broadcaster (v.3.9 at the time of release)
 
